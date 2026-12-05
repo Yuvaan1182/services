@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
-import { MemoryStore } from "../storage/memory-store.store";
+import { MemoryStore } from "../storage/memory.store";
 import { FixedWindowCounter } from "../algorithms/fixed-window-counter.algo";
-import { RateLimitManager } from "./rate-limiter";
+import { RateLimitManager } from "./rate-limiter.manager";
 
 type TestState = {
   count: number;

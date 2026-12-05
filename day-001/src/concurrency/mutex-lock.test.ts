@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { MutexLock } from "./mutex-lock";
+import { MutexLock } from "./mutex-lock.concurrency";
 
 const key = "limit:auth:user-1:window-001";
 

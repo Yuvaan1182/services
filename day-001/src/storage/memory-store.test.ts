@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { MemoryStore } from "./memory-store.store";
+import { MemoryStore } from "./memory.store";
 
 type TestState = {
   count: number;

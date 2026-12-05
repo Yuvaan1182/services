@@ -1,6 +1,6 @@
-import { MutexLock } from "../concurrency/mutex-lock";
-import type { RateLimitAlgorithm } from "../contracts/algo-contract";
-import type { MemoryStore } from "../storage/memory-store.store";
+import { MutexLock } from "../concurrency/mutex-lock.concurrency";
+import type { RateLimitAlgorithm } from "../contracts/algo.contract";
+import type { MemoryStore } from "../storage/memory.store";
 
 export class RateLimitManager<TState> {
   private readonly store: MemoryStore<TState>;

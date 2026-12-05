@@ -1,7 +1,7 @@
 import type {
   ConsumeResult,
   RateLimitAlgorithm,
-} from "../contracts/algo-contract";
+} from "../contracts/algo.contract";
 
 import { getCurrTime, getWindowId } from "../utility/time";
 
