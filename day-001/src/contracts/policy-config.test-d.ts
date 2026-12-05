@@ -1,5 +1,5 @@
 import { expectTypeOf, test } from "vitest";
-import type { PolicyConfig } from "./policy-config";
+import type { PolicyConfig } from "./policy-config.contract";
 
 test("PolicyConfig should enforce valid configuration", () => {
   // Valid configuration

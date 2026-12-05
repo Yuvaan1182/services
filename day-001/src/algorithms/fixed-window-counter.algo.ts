@@ -3,7 +3,7 @@ import type {
   RateLimitAlgorithm,
 } from "../contracts/algo.contract";
 
-import { getCurrTime, getWindowId } from "../utility/time";
+import { getCurrTime, getWindowId } from "../utility/time.util";
 
 /**
  * Configuration required by the Fixed Window Counter algorithm.
